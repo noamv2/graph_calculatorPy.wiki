@@ -14,7 +14,9 @@ This is not a "feeling" but a fact and you can find it in official python <a hre
 <h3>Java times</h3>
 
 The running time of the algorithms in java:<br><br>
-![times](https://github.com/noamv2/Directed-Graphs/blob/master/pics/javaT.jpeg) <br>
+![times](https://github.com/noamv2/Directed-Graphs/blob/master/pics/javaT.jpeg) <be>
+
+<
 
 We gave the tsp its table since we want to test several cases 
 ![pic](https://github.com/noamv2/Directed-Graphs/blob/master/pics/rJavaTsp.jpeg)
@@ -33,3 +35,8 @@ It's easy to notice that the java implementation beat python in any test. Since 
 For example, in both implementations, we are heavily using arrays and their counterparts in python - list. However, List is known 
 to perform poorly when operating on a large data set (<i>e.g<i>: a graph with 100,000 nodes), which often occurred during our tests.
 
+<h3> Computer Specs</h3>
+<strong>OS: </strong> Windowns 11
+<strong>Prossesor: </strong> Interl Core(TM) i7 -10610U CPU @ 1.80GHZ 
+<strong>Ram: 16GB</strong>
+<strong>Generation: </strong> 10th
