@@ -36,7 +36,7 @@ For example, in both implementations, we are heavily using arrays and their coun
 to perform poorly when operating on a large data set (<i>e.g<i>: a graph with 100,000 nodes), which often occurred during our tests.
 
 <h3> Computer Specs</h3>
-<strong>OS: </strong> Windowns 11
-<strong>Prossesor: </strong> Interl Core(TM) i7 -10610U CPU @ 1.80GHZ 
-<strong>Ram: 16GB</strong>
-<strong>Generation: </strong> 10th
+<strong>OS: </strong> Windowns 11 <br>
+<strong>Prossesor: </strong> Interl Core(TM) i7 -10610U CPU @ 1.80GHZ <br>
+<strong>Ram: 16GB</strong> <br>
+<strong>Generation: </strong> 10th<br>
